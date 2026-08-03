@@ -1,0 +1,4 @@
+{
+  "watch": ["server.js", "app.js", "routes", "controllers", "services", "config"],
+  "ignore": ["node_modules", ".env", "package-lock.json", "README.md"]
+}
